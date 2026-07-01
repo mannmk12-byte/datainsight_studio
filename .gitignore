@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- Build output (large — never upload these) ----
+build/
+dist/
+*.manifest
+
+# ---- Logs & temp ----
+*.log
+datainsight.log
+installer/assets/_*_preview.png
+
+# ---- Secrets (never commit API keys) ----
+.streamlit/secrets.toml
+
+# ---- OS / editor junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- Stray leftover folders (safe to delete in File Explorer) ----
+DataInsight Studio/
+{app,app/
+mpl-cache/

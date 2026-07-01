@@ -1,0 +1,15 @@
+# Version RANGES (not exact pins) so pip can grab a prebuilt wheel that matches
+# whatever Python version you have — this avoids trying to compile scipy/numpy
+# from source (the most common build failure on newer Python).
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+scikit-learn>=1.5
+plotly>=5.24
+matplotlib>=3.8
+reportlab>=4.2
+openpyxl>=3.1
+pyinstaller>=6.6
+# AI Assist is optional and uses Ollama (a separate local app from ollama.com).
+# It needs no Python package — the app talks to it over localhost.

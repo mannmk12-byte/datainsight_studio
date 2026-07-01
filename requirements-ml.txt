@@ -1,0 +1,18 @@
+# ----------------------------------------------------------------------
+# Optional ML stack (PyTorch on your NVIDIA RTX 4060 Ti GPU).
+# Install these ONLY when you want the GPU/ML features — they're large.
+#
+# IMPORTANT: install the CUDA (GPU) build of torch with the command below,
+# NOT a plain "pip install torch" (that gives the slower CPU-only build):
+#
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+#
+# Then verify your GPU is detected:
+#
+#   python verify_gpu.py
+#
+# For later model work you may also want (uncomment as needed):
+# transformers
+# accelerate
+# scikit-learn   # already in requirements.txt
+# ----------------------------------------------------------------------
